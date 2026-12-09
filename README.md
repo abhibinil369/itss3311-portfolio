@@ -1,17 +1,17 @@
 # ITSS 3311 Python Portfolio — Abhijith Binil
 
-This repository showcases three Python projects completed for ITSS 3311 (Fall 2026). The assignments progress from dictionary lookups and summary statistics to sequential file logging, and finally to regex-validated input and persistent file storage.
+This repository showcases three Python projects completed for ITSS 3311 (Fall 2026). The assignments progress from dictionary lookups and summary statistics to modular functions and menu-driven character creation, and finally to regex-validated input and persistent file storage.
 
 | Folder | Project | Main skills |
 | :--- | :--- | :--- |
 | [a4-grade-book-lookup](./a4-grade-book-lookup) | Student Grade Book Lookup | Dictionaries, lists, sorting, summary statistics (`sum()`, `len()`, `max()`, `sorted()`) |
-| [a5-visitor-log](./a5-visitor-log) | Visitor Log File Handler | Sequential file I/O (`'w'`, `'r'`, `'a'`), `with open()` context managers |
+| [a5-hero-builder-part1](a5-hero-builder-part1) | Hero Builder Part 1 | Functions, default parameters, loops, menu-driven CLI |
 | [a6-hero-builder-part2](./a6-hero-builder-part2) | Hero Builder Part 2 | Regex validation (`re`), comma-delimited file persistence, `FileNotFoundError` handling |
 
 ## Resume bullets
 
 - **A4 – Student Grade Book Lookup:** Built a Python grade book lookup tool using dictionaries, lists, and sorting functions (`sum()`, `len()`, `max()`, `sorted()`) to calculate student score averages, above-average counts, and dynamic record additions.
-- **A5 – Visitor Log File Handler:** Developed a Python file-logging script demonstrating sequential file I/O modes (`'w'`, `'r'`, `'a'`) using `with open()` context managers to write, append, and read persistent visitor check-in records.
+- **A5 – Hero Builder Part 1:** Built a menu-driven Python RPG character toolkit using modular functions, default and custom parameters, and interactive loops to create hero profiles, simulate damage rolls, and compute XP-based level-ups.
 - **A6 – Hero Builder Part 2:** Engineered a Python character creation application utilizing regular-expression validation (`re`) and comma-delimited file persistence (`hero_save.txt`) with `FileNotFoundError` handling to validate and reload custom hero profiles.
 
 ## Career Map and Discussion
@@ -22,9 +22,9 @@ The card that surprised me most was **Hero Builder Part 2 (Regex Validation & Fi
 
 In **A4: Student Grade Book Lookup**, I used Python dictionaries and lists to store student records and compute summary metrics like averages and above-average counts. Seeing how key-value lookups retrieve specific records in constant time helped me understand how CRM systems and customer databases organize and query user profiles. Similarly, calculating class averages and filtering high performers mirrors how business intelligence dashboards and reporting tools automatically aggregate raw data into actionable KPIs. This project showed me how foundational data structures directly power everyday business analytics.
 
-### A5: Visitor Log
+### A5: Hero Builder Part 1
 
-In **A5: Visitor Log**, I worked with sequential file write (`'w'`), append (`'a'`), and read (`'r'`) modes inside `with open()` context managers to manage visitor check-in records. Understanding the difference between overwriting a file and appending new entries is critical for enterprise software that maintains persistent audit trails, server logs, and transaction histories. Using `with open()` also taught me the importance of safely closing file handles so historical records are never corrupted or accidentally lost. In production environments, this kind of reliable, non-destructive logging is essential for compliance and troubleshooting.
+In **A5: Hero Builder Part 1**, I structured an RPG character toolkit using modular functions with default and custom parameters alongside an interactive menu loop. Breaking tasks like hero creation, damage calculation, and XP level-ups into separate functions showed me how real-world applications isolate reusable business logic so each feature can be maintained independently. Using default parameters also mirrors how configurable software services provide sensible baseline behavior while still allowing callers to override specific options when needed. Finally, wrapping these functions in a menu-driven CLI demonstrated how user-facing workflows guide people through multi-step operations without duplicating code.
 
 ### A6: Hero Builder Part 2
 
