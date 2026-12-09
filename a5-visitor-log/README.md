@@ -17,4 +17,4 @@ A Python file-handling script that creates a `visitor_log.txt` file in write mod
 Managing write, append, and read file modes in Python parallels how enterprise applications maintain audit trails, server logs, and transaction histories. In business operations, systems must append new events without overwriting historical records while safely closing file streams to prevent data corruption. Even a lightweight visitor check-in log demonstrates the foundational persistence layer behind automated activity tracking.
 
 ## Acknowledgments
-Developed by Abhijith Binil for ITSS 3311 using Python 3 file I/O (`open()`).
+This code was written by Abhijith Binil for ITSS 3311 using Python 3 file I/O (`with open()`), with AI assistance used only for README formatting and documentation review (no outside code copied).
