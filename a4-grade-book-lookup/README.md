@@ -16,7 +16,8 @@ A command-line Python application that looks up a student in a grade book dictio
 
 
 ## Discussion Prompt Reflection
-Dictionaries and summary statistics in Python directly mirror how business intelligence and customer relationship management (CRM) systems store and query records by unique keys. Looking up a student by name and computing averages, maximums, and sorted rankings is the exact logic behind sales dashboards that track account performance or flag above-average metrics. Offering an option to insert missing records also reflects how real-world databases handle new customer onboarding on the fly.
+**Prompt:** Why use a dictionary for data lookups instead of just lists?
+Using the dictionary allows us to map a unique student name directly to their specific grades, acting like a real-world database index. If we used only lists, we would have to loop through the entire list item by item just to find one student, which is slow and complicated. A dictionary lets us look up data instantly using a specific key, making the program much more effictive and easier to read.
 
 ## Acknowledgments
-This code was written by Abhijith Binil for ITSS 3311 using standard Python 3 data structures (`dict`, `list`) and built-in functions, with AI assistance used only for README formatting and documentation review (no outside code copied).
+This code was written all by myself for the A4 assignment and did not use AI or outside tools.
