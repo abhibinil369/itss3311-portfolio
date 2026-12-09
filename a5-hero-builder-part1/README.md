@@ -20,7 +20,9 @@ python3 A5_Binil_Abhijith.py
 <img width="878" height="453" alt="Screenshot 2026-12-09 at 5 21 27 PM" src="https://github.com/user-attachments/assets/e794c640-0997-45c0-b5d9-c7670f3e86de" />
 
 ## Discussion Prompt Reflection
-Building Hero Builder Part 1 demonstrated how organizing code into reusable functions with default and custom parameters creates a clean, modular software architecture where each capability can be tested and maintained independently. In real-world applications, this same pattern powers business workflow automation by allowing core calculation and validation routines to be reused across different scenarios with configurable inputs. Pairing these functions with conditional logic and a menu-driven loop mirrors how interactive user interfaces continuously respond to user selections and update system state. Together, these techniques make it easier to scale small scripts into reliable, maintainable tools.
+**Prompt:** Why do well-designed functions return values instead of printing them?
+
+When a function returns its message, the rest of the program gets to choose what to do with it. It could print it, but a scoreboard could also save it, a store could check the damage number to price an item, or a test could check that it's correct. If the function printed the message itself, it would only work for showing text on the screen, and nothing else could reuse the result. Returning keeps the function flexible: it does one job (working out the damage) and leaves showing the result to other code.
 
 ## Acknowledgments
 This code was written all by myself for the A4 assignment and did not use AI or outside tools.
