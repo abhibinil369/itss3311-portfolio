@@ -20,4 +20,4 @@ python3 A5_Binil_Abhijith.py
 When a function returns its message, the rest of the program gets to choose what to do with it. It could print it, but a scoreboard could also save it, a store could check the damage number to price an item, or a test could check that it's correct. If the function printed the message itself, it would only work for showing text on the screen, and nothing else could reuse the result. Returning keeps the function flexible: it does one job (working out the damage) and leaves showing the result to other code.
 
 ## Acknowledgments
-This code was written all by myself for the A4 assignment and did not use AI or outside tools.
+This code was written all by myself for the A5 assignment and did not use AI or outside tools.
