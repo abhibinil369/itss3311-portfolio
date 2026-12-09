@@ -5,10 +5,11 @@ An interactive Python character builder that validates a hero's name, 6-characte
 
 ## How to Run It
 1. Ensure Python 3 is installed.
-2. Open a terminal in this folder and run:
+2. **Option 1 (Terminal):** Open a terminal in this folder and run:
    ```bash
    python3 A6_Binil_Abhijith.py
    ```
+3. **Option 2 (VS Code):** Open this folder in VS Code, open `A6_Binil_Abhijith.py`, and click **Run Python File**.
 
 ## Screenshot
 ![Hero Builder Part 2 Output](./screenshot.png)
