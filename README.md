@@ -14,9 +14,9 @@ This repository showcases three Python projects completed for ITSS 3311 (Fall 20
 - **A5 – Hero Builder Part 1:** Built a menu-driven Python RPG toolkit with reusable functions for hero creation and damage rolls that uses default parameters, checked with sample calls at startup.
 - **A6 – Hero Builder Part 2:** Extended a Python hero builder with regex validation for names and IDs that re-prompts until input is valid, and saved heroes to a text file so they reload on the next run.
 
-## Career Map and Discussion
+## Career Map card that surprised me the most
 
-The card that surprised me most was **Hero Builder Part 2 (Regex Validation & File Persistence)** because I realized how much real-world software relies on strict pattern matching before saving data so a single formatting mistake does not break file parsing later.
+The card that surprised me most was ** A6 Hero Builder Part 2 (Regex Validation & File Persistence)** because I realized how much real-world software relies on strict pattern matching before saving data so a single formatting mistake does not break file parsing later.
 
 
 ## How to run
