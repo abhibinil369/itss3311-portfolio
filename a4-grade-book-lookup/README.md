@@ -17,6 +17,7 @@ A command-line Python application that looks up a student in a grade book dictio
 
 ## Discussion Prompt Reflection
 **Prompt:** Why use a dictionary for data lookups instead of just lists?
+
 Using the dictionary allows us to map a unique student name directly to their specific grades, acting like a real-world database index. If we used only lists, we would have to loop through the entire list item by item just to find one student, which is slow and complicated. A dictionary lets us look up data instantly using a specific key, making the program much more effictive and easier to read.
 
 ## Acknowledgments
