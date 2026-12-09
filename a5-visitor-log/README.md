@@ -5,10 +5,11 @@ A Python file-handling script that creates a `visitor_log.txt` file in write mod
 
 ## How to Run It
 1. Ensure Python 3 is installed.
-2. Open a terminal in this folder and run:
+2. **Option 1 (Terminal):** Open a terminal in this folder and run:
    ```bash
    python3 A5_Binil_Abhijith.py
    ```
+3. **Option 2 (VS Code):** Open this folder in VS Code, open `A5_Binil_Abhijith.py`, and click **Run Python File**.
 
 ## Screenshot
 ![Visitor Log Output](./screenshot.png)
