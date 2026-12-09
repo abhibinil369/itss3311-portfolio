@@ -16,7 +16,7 @@ This repository showcases three Python projects completed for ITSS 3311 (Fall 20
 
 ## Career Map card that surprised me the most
 
-The card that surprised me most was ** A6 Hero Builder Part 2 (Regex Validation & File Persistence)** because I realized how much real-world software relies on strict pattern matching before saving data so a single formatting mistake does not break file parsing later.
+The card that surprised me most was **A6 Hero Builder Part 2 (Regex Validation & File Persistence)** because I realized how much real-world software relies on strict pattern matching before saving data so a single formatting mistake does not break file parsing later.
 
 
 ## How to run
