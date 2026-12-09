@@ -7,7 +7,6 @@ This interactive Python RPG toolkit uses reusable functions with default and cus
 This program uses standard Python 3 with no external dependencies.
 
 
-**Option 1: Terminal**
 ```bash
 python3 A5_Binil_Abhijith.py
 ```
