@@ -6,12 +6,8 @@ This interactive Python RPG toolkit uses reusable functions with default and cus
 ## How to Run It
 This program uses standard Python 3 with no external dependencies.
 
-**Option 1: VS Code**
-1. Open the `a5-hero-builder-part1` folder in VS Code.
-2. Open `A5_Binil_Abhijith.py`.
-3. Click **Run Python File** in the top-right corner.
 
-**Option 2: Terminal**
+**Option 1: Terminal**
 ```bash
 python3 A5_Binil_Abhijith.py
 ```
