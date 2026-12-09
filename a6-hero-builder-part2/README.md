@@ -19,4 +19,4 @@ An interactive Python character builder that validates a hero's name, 6-characte
 Validating input before saving ensures that corrupted, blank, or maliciously formatted data never enters our system. In a real-world application like a customer database, bad data can crash the entire system when it tries to load or process it later. By using while loops and regular expressions to force the user to enter correct data upfront, we protect our save files and guarantee the program will run smoothly the next time it opens.
 
 ## Acknowledgments
-This code was written all by myself for the A5 assignment and did not use AI or outside tools.
+This code was written all by myself for the A6 assignment and did not use AI or outside tools.
