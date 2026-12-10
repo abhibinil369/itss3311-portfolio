@@ -5,7 +5,7 @@ A command-line Python application that looks up a student in a grade book dictio
 
 ## How to Run It
 
-   ```bash
+   ```bash 
    python3 A4_Binil_Abhijith.py
    ```
 
