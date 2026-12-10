@@ -12,7 +12,7 @@ An interactive Python character builder that validates a hero's name, 6-characte
 ## Screenshot
 <img width="1598" height="234" alt="image" src="https://github.com/user-attachments/assets/c6f46486-8532-4967-a119-e80005d1cbfe" />
 
-
+ 
 ## Discussion Prompt Reflection
 **Prompt:** Why is it important to validate user input before saving it to a file?
 
